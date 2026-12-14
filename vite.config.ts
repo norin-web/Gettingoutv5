@@ -4,9 +4,9 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-  // Served at https://norin-web.github.io/Gettingoutv5/ until a custom domain is attached.
-  // When attaching a custom domain, switch base to "/" and add public/CNAME in the same commit.
-  base: "/Gettingoutv5/",
+  // Custom domain touchbasehub.online (public/CNAME) serves from root.
+  // If the domain is ever removed, switch back to "/Gettingoutv5/" or every asset 404s.
+  base: "/",
   plugins: [react(), tailwindcss()],
   resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
 });
